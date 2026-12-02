@@ -883,6 +883,124 @@ def guide(state: State) -> Page:
     ])
 
 
+add_website_css("""
+body {
+    background: linear-gradient(135deg, #e8f4f5, #f4f7fc) !important;
+    color: #17334b !important;
+    font-family: system-ui, Arial, sans-serif !important;
+    line-height: 1.65;
+}
+h1, h2, h3 {
+    color: #153e55 !important;
+    letter-spacing: 0.025em;
+    line-height: 1.3;
+}
+h1, h3 {
+    font-size: clamp(1.5rem, 4vw, 2.1rem) !important;
+    background: linear-gradient(110deg, #123b56, #087e83);
+    color: white !important;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px #123b5620;
+    margin-bottom: 18px;
+}
+h2 {
+    font-size: 1.2rem !important;
+    background: #e3f2f2;
+    border-left: 5px solid #087e83;
+    border-radius: 5px;
+    padding: 12px 16px;
+    margin-top: 26px;
+    margin-bottom: 12px;
+}
+p, li {
+    color: #29465b;
+    line-height: 1.7;
+}
+ul {
+    background: #ffffff;
+    border: 1px solid #c9dfe5;
+    border-radius: 12px;
+    padding: 18px 18px 18px 38px;
+}
+li { margin: 7px 0; }
+li::marker { color: #087e83; }
+input:not([type='checkbox']):not([type='radio']):not([type='hidden']),
+textarea, select {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 620px;
+    background: white !important;
+    color: #17334b !important;
+    border: 1px solid #a9c4ce !important;
+    border-radius: 8px !important;
+    padding: 11px 14px !important;
+    margin: 5px 0 12px;
+    font-size: 1rem;
+}
+input:focus, textarea:focus, select:focus, button:focus-visible {
+    outline: 3px solid #53bfc5 !important;
+    outline-offset: 2px;
+}
+input[type='checkbox'] {
+    accent-color: #087e83;
+    width: 20px;
+    height: 20px;
+}
+button {
+    background: #087e83 !important;
+    color: white !important;
+    border: 1px solid #087e83 !important;
+    border-radius: 9px !important;
+    padding: 11px 18px !important;
+    margin: 8px 6px 8px 0 !important;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 8px #123b5620;
+    transition: background-color 150ms ease, box-shadow 150ms ease;
+}
+button:hover {
+    background: #075e65 !important;
+    box-shadow: 0 5px 12px #123b5630;
+}
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.chem-equation, .chem-result, .chem-error, .chem-success {
+    display: block;
+    padding: 14px 18px;
+    margin: 10px 0;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+.chem-equation {
+    background: #163e55;
+    color: #fff !important;
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+.chem-result {
+    background: #fff;
+    border: 1px solid #c9dfe5;
+    border-left: 4px solid #087e83;
+    color: #17334b !important;
+    font-weight: 600;
+}
+.chem-error {
+    background: #fff0ef;
+    color: #942b2b !important;
+    border: 1px solid #e7b5b5;
+}
+.chem-success {
+    background: #e4f5ed;
+    color: #176344 !important;
+    border: 1px solid #a8d9c2;
+}
+@media (max-width: 600px) {
+    h1, h3 { padding: 16px; }
+    button { max-width: 100%; white-space: normal; }
+}
+""")
+
+
 # -----------------------------------------
 # START THE WEBSITE
 # -----------------------------------------
